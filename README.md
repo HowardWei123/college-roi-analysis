@@ -14,8 +14,8 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-The notebooks read `data/raw/institutions.csv`, the saved College Scorecard snapshot. They do not retrieve live API data or read `.env`. The original source and timestamp remain in `data/manifest.json`. Milestone 1 writes a simple 15-column cleaned dataset to `data/processed/institutions.csv`.
+Milestones 0 and 1 read `data/Most-Recent-Cohorts-Institution.csv` directly, selecting 20 fields from its 3,379 columns. Milestone 1 writes the 15-column cleaned dataset to `data/processed/institutions.csv` and Milestones 2 to 3 read that cleaned file. Source details and hashes are in `data/manifest.json`. Keep the original CSV in the `data` folder when running the project.
 
-Open [dashboard.html](interactive_charts/dashboard.html) in a browser after Milestone 3. The one HTML file includes all four panels and its chart library. Hover, zoom, and the degree dropdown work offline.
+Open [dashboard.html](interactive_charts/dashboard.html) in a browser after Milestone 3. The one HTML file includes all four panels and its chart library.
 
 The current data contain 6,272 institutions. Outcomes describe different populations and cohorts; comparisons are associations, not causal college returns.
